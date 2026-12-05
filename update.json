@@ -1,8 +1,0 @@
-{
-  "versionCode": 3,
-  "versionName": "1.1.3",
-  "changelog": "- Cập nhật kênh (160 kênh)\n- Sửa link hỏng\n- Thêm kênh mới",
-  "downloadUrl": "https://raw.githubusercontent.com/boxgovap/listtv/main/app-release.apk",
-  "sha256": "e60595196c4a8c51c5bcdf078b6edf44b2ac8b5d13baabd1aa939ef02f760525",
-  "playlistSha256": "3b8fe7c969c2b80049a88f7cb65e40fa936d1b94bae484f17e5074949ad83507"
-}
