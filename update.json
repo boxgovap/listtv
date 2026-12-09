@@ -1,8 +1,8 @@
 {
   "versionCode": 3,
   "versionName": "1.1.3",
-  "changelog": "- Playlist bản sạch: chỉ kênh phát miễn phí chính thống\n- Sửa link hỏng",
+  "changelog": "- Playlist bản sạch: chỉ kênh phát miễn phí chính thống\n- Sửa link Hà Tĩnh (link chính thức Báo Hà Tĩnh)",
   "downloadUrl": "https://raw.githubusercontent.com/boxgovap/listtv/main/app-release.apk",
   "sha256": "e60595196c4a8c51c5bcdf078b6edf44b2ac8b5d13baabd1aa939ef02f760525",
-  "playlistSha256": "1fbb35a5e8fd6d268615d55af7847a73ccceb0dcb02e09cfbc42372598e915e0"
+  "playlistSha256": "574616d51f886401c4aedd3a38d90128bda688ea8bf5a5a97deea0edde03c6de"
 }
